@@ -167,23 +167,29 @@ Session-based authentication.
 
 User-specific financial data access.
 
-<h2 id="-screenshot">🖥️ 03. Application Screenshot</h2>
 
-<h3>🤖 FinBot — Personal Banking Chatbot</h3>
 
-🖥️ 03. Application Screenshots
+<h2 id="application-screenshots">🖥️ 03. Application Screenshots</h2>
 
-Explore the FinBot application interface and its natural language banking functionalities.
+<p align="center">
+  Explore the <b>FinBot — Personal Banking Chatbot</b> interface and its natural language banking functionalities.
+</p>
 
-🔐 1. User Authentication
+---
 
-Login Page
+<h3>🔐 1. User Authentication</h3>
 
-<p align="center">   <img src="assets/screenshots/login.png" width="90%" alt="FinBot Login Page"/> </p>
+<h4>🔑 Login Page</h4>
 
-<p align="center">   <b>Figure 1 — Secure User Login Interface</b> </p>
+<p align="center">
+  <img src="assets/screenshots/login.png" width="90%" alt="FinBot Login Page"/>
+</p>
 
-Signup Page
+<p align="center">
+  <b>Figure 1 — Secure User Login Interface</b>
+</p>
+
+<h4>📝 Signup Page</h4>
 
 <p align="center">
   <img src="assets/screenshots/signup.png" width="90%" alt="FinBot Signup Page"/>
@@ -193,7 +199,9 @@ Signup Page
   <b>Figure 2 — New User Registration Interface</b>
 </p>
 
-🤖 2. Personal Banking Chatbot
+---
+
+<h3>🤖 2. Personal Banking Chatbot</h3>
 
 <p align="center">
   <img src="assets/screenshots/chatbot.png" width="95%" alt="FinBot Chatbot Interface"/>
@@ -203,17 +211,25 @@ Signup Page
   <b>Figure 3 — Main Personal Banking Chatbot Interface</b>
 </p>
 
-🏦 3. Account Balance Inquiry
+---
 
-Ask FinBot to retrieve individual bank account balances or calculate the total balance across accounts.
+<h3>🏦 3. Account Balance Inquiry</h3>
 
-<p align="center">   <img src="assets/screenshots/balance_check.png" width="90%" alt="Account Balance Query"/> </p>
+<p>Ask FinBot to retrieve individual bank account balances or calculate the total balance across accounts.</p>
 
-<p align="center">   <b>Figure 4 — Bank Account Balance Retrieval</b> </p>
+<p align="center">
+  <img src="assets/screenshots/balance_check.png" width="90%" alt="Account Balance Query"/>
+</p>
 
-💳 4. Transaction History
+<p align="center">
+  <b>Figure 4 — Bank Account Balance Retrieval</b>
+</p>
 
-Retrieve recent transactions and explore income and expense information using natural language queries.
+---
+
+<h3>💳 4. Transaction History</h3>
+
+<p>Retrieve recent transactions and explore income and expense information using natural language queries.</p>
 
 <p align="center">
   <img src="assets/screenshots/transactions.png" width="90%" alt="Transaction History Query"/>
@@ -223,9 +239,11 @@ Retrieve recent transactions and explore income and expense information using na
   <b>Figure 5 — Recent Transaction Information</b>
 </p>
 
-💰 5. Budget Management
+---
 
-Ask FinBot about allocated budgets, total spending, and remaining budget amounts.
+<h3>💰 5. Budget Management</h3>
+
+<p>Ask FinBot about allocated budgets, total spending, and remaining budget amounts.</p>
 
 <p align="center">
   <img src="assets/screenshots/budget.png" width="90%" alt="Budget Management Query"/>
@@ -235,9 +253,11 @@ Ask FinBot about allocated budgets, total spending, and remaining budget amounts
   <b>Figure 6 — Budget and Spending Information</b>
 </p>
 
-👤 6. User Information
+---
 
-Retrieve personal profile information associated with the authenticated user.
+<h3>👤 6. User Information</h3>
+
+<p>Retrieve personal profile information associated with the authenticated user.</p>
 
 <p align="center">
   <img src="assets/screenshots/user_information.png" width="90%" alt="User Information Query"/>
@@ -247,9 +267,11 @@ Retrieve personal profile information associated with the authenticated user.
   <b>Figure 7 — Personal User Information Retrieval</b>
 </p>
 
-🧾 7. Bill Management
+---
 
-Check upcoming bills, pending payments, bill amounts, and due dates.
+<h3>🧾 7. Bill Management</h3>
+
+<p>Check upcoming bills, pending payments, bill amounts, and due dates.</p>
 
 <p align="center">
   <img src="assets/screenshots/bills.png" width="90%" alt="Bill Management Query"/>
@@ -259,9 +281,11 @@ Check upcoming bills, pending payments, bill amounts, and due dates.
   <b>Figure 8 — Bill Information and Payment Tracking</b>
 </p>
 
-🎯 8. Financial Goal Tracking
+---
 
-Retrieve savings goals, target amounts, saved amounts, and remaining amounts.
+<h3>🎯 8. Financial Goal Tracking</h3>
+
+<p>Retrieve savings goals, target amounts, saved amounts, and remaining amounts.</p>
 
 <p align="center">
   <img src="assets/screenshots/financial_goals.png" width="90%" alt="Financial Goals Query"/>
@@ -271,9 +295,11 @@ Retrieve savings goals, target amounts, saved amounts, and remaining amounts.
   <b>Figure 9 — Financial Goal Tracking</b>
 </p>
 
-📊 9. Financial Expense Analysis
+---
 
-Explore monthly expense comparisons and yearly category-wise spending through chatbot queries.
+<h3>📊 9. Financial Expense Analysis</h3>
+
+<p>Explore monthly expense comparisons and yearly category-wise spending through chatbot queries.</p>
 
 <p align="center">
   <img src="assets/screenshots/expense_analysis.png" width="90%" alt="Financial Expense Analysis"/>
@@ -282,6 +308,10 @@ Explore monthly expense comparisons and yearly category-wise spending through ch
 <p align="center">
   <b>Figure 10 — Financial Expense Analysis</b>
 </p>
+
+---
+
+
 
 <h2>🛠️ 04. Technology Stack</h2>
 
