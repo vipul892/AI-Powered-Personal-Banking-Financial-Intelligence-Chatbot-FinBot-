@@ -377,32 +377,34 @@ FinBot uses a MySQL relational database to store and manage user and financial i
 
 Personal_Banking_Chatbot/
 │
-├── authentication/                   # User authentication and session management
-│   ├── auth.py                       # User login and registration
-│   ├── password.py                   # Password hashing and verification
-│   └── session.py                    # Session state management
+├── authentication/                 
+│   ├── auth.py                      
+│   ├── password.py                   
+│   └── session.py                 
 │
-├── chatbot/                          # Chatbot controller
-│   └── chatbot_controller.py         # Handles chatbot query processing
+├── chatbot/                          
+│   └── chatbot_controller.py         
 │
-├── data/                             # Project datasets
-│   ├── clean/                        # Cleaned datasets
-│   └── raw/                          # Original raw datasets
+├── data/                             
+│   ├── clean/                        
+│   └── raw/                         
 │
-├── database/                         # MySQL database operations
+├── database/                         
 │   ├── __init__.py
-│   ├── connection.py                 # MySQL database connection
-│   ├── load_csv_to_mysql.py          # CSV data loading into MySQL
-│   └── schema.sql                    # Database schema
+│   ├── connection.py                 
+│   ├── load_csv_to_mysql.py          
+│   └── schema.sql                    
 │
-├── models/                           # Trained machine learning models
-│   ├── intent_classifier.pkl         # Trained intent classification model
-│   └── tfidf_model.pkl               # TF-IDF vectorizer model
+├── models/                          
+│   ├── intent_classifier.pkl         
+│   └── tfidf_model.pkl               
 │
-├── nlp/                              # NLP preprocessing notebooks
+├── nlp/                             
 │   └── 01_Intent_Data_Preprocessing.ipynb
+│   ├── 02_Intent_classification.ipynb          
+│   └── 03_entity_extraction.ipynb   
 │
-├── notebooks/                        # Exploratory data analysis notebooks
+├── notebooks/                        
 │   ├── 01_Users_Data_EDA.ipynb
 │   ├── 02_Accounts_Data_EDA.ipynb
 │   ├── 03_transactions_Data_EDA.ipynb
@@ -410,23 +412,23 @@ Personal_Banking_Chatbot/
 │   ├── 05_Budgets_Data_EDA.ipynb
 │   └── 06_Financial_goals_Data_EDA.ipynb
 │
-├── ui_pages/                         # Streamlit application pages
-│   ├── chatbot.py                    # Chatbot interface
-│   ├── login.py                      # Login page
-│   └── signup.py                     # User registration page
+├── ui_pages/                         
+│   ├── chatbot.py                  
+│   ├── login.py                   
+│   └── signup.py                     
 │
-├── utils/                            # NLP and chatbot utility modules
+├── utils/                            
 │   ├── __init__.py
-│   ├── entity_extraction.py          # Extract entities from user queries
-│   ├── intent_classification.py      # Predict user query intent
-│   ├── nlp_preprocessing.py          # Text cleaning and preprocessing
-│   ├── response_generator.py         # Generate chatbot responses
-│   ├── sql_query_builder.py          # Build SQL queries dynamically
-│   └── test.py                       # Testing utilities
+│   ├── entity_extraction.py          
+│   ├── intent_classification.py    
+│   ├── nlp_preprocessing.py         
+│   ├── response_generator.py        
+│   ├── sql_query_builder.py          
+│   └── test.py                       
 │
-├── app.py                            # Main Streamlit application
-├── .env                              # Environment variables (local only)
-└── README.md                         # Project documentation
+├── app.py                            
+├── .env                              
+└── README.md                        
 
 📌 Module Description
 
