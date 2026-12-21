@@ -171,16 +171,116 @@ User-specific financial data access.
 
 <h3>🤖 FinBot — Personal Banking Chatbot</h3>
 
+🖥️ 03. Application Screenshots
+
+Explore the FinBot application interface and its natural language banking functionalities.
+
+🔐 1. User Authentication
+
+Login Page
+
+<p align="center">   <img src="assets/screenshots/login.png" width="90%" alt="FinBot Login Page"/> </p>
+
+<p align="center">   <b>Figure 1 — Secure User Login Interface</b> </p>
+
+Signup Page
+
 <p align="center">
-  <img src="assets/screenshots/chatbot.png" width="95%" alt="FinBot Personal Banking Chatbot Interface"/>
+  <img src="assets/screenshots/signup.png" width="90%" alt="FinBot Signup Page"/>
 </p>
 
 <p align="center">
-  <b>Figure 1 — Interactive Personal Banking Chatbot Interface</b>
+  <b>Figure 2 — New User Registration Interface</b>
+</p>
+
+🤖 2. Personal Banking Chatbot
+
+<p align="center">
+  <img src="assets/screenshots/chatbot.png" width="95%" alt="FinBot Chatbot Interface"/>
 </p>
 
 <p align="center">
-  <i>Ask questions about your banking and financial information using natural language.</i>
+  <b>Figure 3 — Main Personal Banking Chatbot Interface</b>
+</p>
+
+🏦 3. Account Balance Inquiry
+
+Ask FinBot to retrieve individual bank account balances or calculate the total balance across accounts.
+
+<p align="center">   <img src="assets/screenshots/balance_check.png" width="90%" alt="Account Balance Query"/> </p>
+
+<p align="center">   <b>Figure 4 — Bank Account Balance Retrieval</b> </p>
+
+💳 4. Transaction History
+
+Retrieve recent transactions and explore income and expense information using natural language queries.
+
+<p align="center">
+  <img src="assets/screenshots/transactions.png" width="90%" alt="Transaction History Query"/>
+</p>
+
+<p align="center">
+  <b>Figure 5 — Recent Transaction Information</b>
+</p>
+
+💰 5. Budget Management
+
+Ask FinBot about allocated budgets, total spending, and remaining budget amounts.
+
+<p align="center">
+  <img src="assets/screenshots/budget.png" width="90%" alt="Budget Management Query"/>
+</p>
+
+<p align="center">
+  <b>Figure 6 — Budget and Spending Information</b>
+</p>
+
+👤 6. User Information
+
+Retrieve personal profile information associated with the authenticated user.
+
+<p align="center">
+  <img src="assets/screenshots/user_information.png" width="90%" alt="User Information Query"/>
+</p>
+
+<p align="center">
+  <b>Figure 7 — Personal User Information Retrieval</b>
+</p>
+
+🧾 7. Bill Management
+
+Check upcoming bills, pending payments, bill amounts, and due dates.
+
+<p align="center">
+  <img src="assets/screenshots/bills.png" width="90%" alt="Bill Management Query"/>
+</p>
+
+<p align="center">
+  <b>Figure 8 — Bill Information and Payment Tracking</b>
+</p>
+
+🎯 8. Financial Goal Tracking
+
+Retrieve savings goals, target amounts, saved amounts, and remaining amounts.
+
+<p align="center">
+  <img src="assets/screenshots/financial_goals.png" width="90%" alt="Financial Goals Query"/>
+</p>
+
+<p align="center">
+  <b>Figure 9 — Financial Goal Tracking</b>
+</p>
+
+📊 9. Financial Expense Analysis
+
+Explore monthly expense comparisons and yearly category-wise spending through chatbot queries.
+
+<p align="center">
+  <img src="assets/screenshots/expense_analysis.png" width="90%" alt="Financial Expense Analysis"/>
+</p>
+
+<p align="center">
+  <b>Figure 10 — Financial Expense Analysis</b>
 </p>
 
 <h2>🛠️ 04. Technology Stack</h2>
