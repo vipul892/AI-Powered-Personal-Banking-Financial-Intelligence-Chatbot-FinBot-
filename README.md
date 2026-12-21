@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 💰 FinBot
 
@@ -9,15 +9,23 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/NLP-Text_Processing-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Machine_Learning-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/NLP-Text_Processing-8A2BE2?style=for-the-badge" alt="NLP"/>
+<img src="https://img.shields.io/badge/Machine_Learning-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
 
 <br><br>
 
-<table align="center"> <tr> <td align="center"><a href="#-overview">📌 Overview</a></td> <td align="center"><a href="#-features">🚀 Features</a></td> <td align="center"><a href="#-screenshots">🖥️ Screenshots</a></td> <td align="center"><a href="#-architecture">🧠 Architecture</a></td> <td align="center"><a href="#-installation">⚙️ Installation</a></td> </tr> </table>
+<table align="center">
+<tr>
+<td align="center"><a href="#-overview">📌 Overview</a></td>
+<td align="center"><a href="#-features">🚀 Features</a></td>
+<td align="center"><a href="#-screenshot">🖥️ Screenshot</a></td>
+<td align="center"><a href="#-architecture">🧠 Architecture</a></td>
+<td align="center"><a href="#-installation">⚙️ Installation</a></td>
+</tr>
+</table>
 
 </div>
 
@@ -25,17 +33,20 @@
 
 FinBot is an AI-powered personal banking and financial intelligence chatbot designed to simplify personal financial management through natural language interaction.
 
-Built using Python, Natural Language Processing (NLP), Streamlit, and MySQL, FinBot enables users to retrieve and analyze financial information by asking questions in everyday language.
+Built using Python, Natural Language Processing (NLP), Streamlit, and MySQL, FinBot allows users to retrieve and analyze their financial information by asking questions in everyday language.
 
-Instead of manually navigating multiple financial records or writing SQL queries, users can interact with FinBot to manage and understand their financial activities.
+Instead of manually navigating financial records or writing SQL queries, users can interact with FinBot to understand their financial activities.
 
 🎯 Project Objectives
 
 <table>
+<thead>
 <tr>
-<th width="35%">Objective</th>
+<th width="30%">Objective</th>
 <th>Description</th>
 </tr>
+</thead>
+<tbody>
 <tr>
 <td><b>Intelligent Chatbot</b></td>
 <td>Develop a conversational banking assistant that understands natural language queries.</td>
@@ -46,34 +57,35 @@ Instead of manually navigating multiple financial records or writing SQL queries
 </tr>
 <tr>
 <td><b>Dynamic SQL Generation</b></td>
-<td>Convert user queries into database queries based on detected intents and entities.</td>
+<td>Convert user queries into database queries using detected intents and entities.</td>
 </tr>
 <tr>
 <td><b>Database Integration</b></td>
 <td>Connect Python applications with a MySQL relational database.</td>
 </tr>
 <tr>
-<td><b>Financial Analytics</b></td>
-<td>Build interactive dashboards for financial monitoring and analysis.</td>
+<td><b>Financial Management</b></td>
+<td>Enable users to retrieve account, transaction, budget, bill, and savings-goal information.</td>
 </tr>
 <tr>
 <td><b>User Authentication</b></td>
-<td>Implement secure login, registration, and user-specific data access.</td>
+<td>Implement user registration, login, password security, and session management.</td>
 </tr>
+</tbody>
 </table>
 
 💡 What FinBot Can Do
 
-<table>
+<table align="center">
 <tr>
-<td align="center">🏦<br><b>Bank Accounts</b><br><sub>Balance & account details</sub></td>
-<td align="center">💳<br><b>Transactions</b><br><sub>Income & expenses</sub></td>
-<td align="center">📊<br><b>Analytics</b><br><sub>Financial insights</sub></td>
+<td align="center">🏦<br><b>Bank Accounts</b><br><sub>Balance and account details</sub></td>
+<td align="center">💳<br><b>Transactions</b><br><sub>Income and expenses</sub></td>
+<td align="center">💰<br><b>Budgets</b><br><sub>Spending management</sub></td>
 </tr>
 <tr>
-<td align="center">💰<br><b>Budgets</b><br><sub>Spending management</sub></td>
 <td align="center">🎯<br><b>Financial Goals</b><br><sub>Savings progress</sub></td>
 <td align="center">🧾<br><b>Bills</b><br><sub>Due-date tracking</sub></td>
+<td align="center">🤖<br><b>Chatbot</b><br><sub>Natural language queries</sub></td>
 </tr>
 </table>
 
@@ -85,11 +97,11 @@ Natural Language Processing: Understand banking-related user queries.
 
 Intent Classification: Identify the purpose of user requests.
 
-Entity Extraction: Extract banks, account types, dates, categories, and amounts.
+Entity Extraction: Extract relevant banks, account types, dates, categories, and amounts.
 
-Dynamic SQL Generation: Generate database queries based on detected intents and entities.
+Dynamic SQL Query Generation: Build database queries based on detected intents and entities.
 
-Conversational Responses: Return structured and readable financial information.
+Conversational Responses: Convert database results into understandable responses.
 
 General Conversation: Handle greetings, thanks, and general interactions.
 
@@ -99,7 +111,7 @@ View registered bank accounts.
 
 Check individual account balances.
 
-Calculate total balances across multiple accounts.
+Calculate total balances across accounts.
 
 Retrieve accounts using bank names and account types.
 
@@ -113,23 +125,11 @@ Perform category-wise expense analysis.
 
 Compare monthly and yearly expenses.
 
-Explore transaction history.
-
-<h3>📊 Financial Dashboard</h3>
-
-Total account balance overview.
-
-Income and expense summaries.
-
-Monthly spending trends.
-
-Category-wise expense analysis.
-
-Financial KPIs and visual insights.
+Explore transaction history through chatbot queries.
 
 <h3>💰 Budget Management</h3>
 
-View allocated budgets.
+Retrieve allocated budgets.
 
 Track total spending.
 
@@ -167,61 +167,20 @@ Session-based authentication.
 
 User-specific financial data access.
 
-<h2 id="-screenshots">🖥️ 03. Application Screenshots</h2>
+<h2 id="-screenshot">🖥️ 03. Application Screenshot</h2>
+
+<h3>🤖 FinBot — Personal Banking Chatbot</h3>
 
 <p align="center">
-<b>FinBot Application Interface</b><br>
-<sub>Application screenshots and user interface previews</sub>
+  <img src="assets/screenshots/chatbot.png" width="95%" alt="FinBot Personal Banking Chatbot Interface"/>
 </p>
 
-Add your actual application screenshots to assets/screenshots/. The following image paths are placeholders until you upload the corresponding files.
-
-<h3>🤖 Chatbot Interface</h3>
-
 <p align="center">
-<img src="assets/screenshots/chatbot.png" width="95%" alt="FinBot Chatbot Interface"/>
-<br>
-<b>Figure 1 — Interactive Personal Banking Chatbot</b>
+  <b>Figure 1 — Interactive Personal Banking Chatbot Interface</b>
 </p>
 
-<hr>
-
-<h3>📊 Financial Dashboard</h3>
-
 <p align="center">
-<img src="assets/screenshots/dashboard.png" width="95%" alt="FinBot Financial Dashboard"/>
-<br>
-<b>Figure 2 — Financial Dashboard and Analytics</b>
-</p>
-
-<hr>
-
-<h3>💳 Transaction Management</h3>
-
-<p align="center">
-<img src="assets/screenshots/transactions.png" width="95%" alt="FinBot Transaction Management"/>
-<br>
-<b>Figure 3 — Transaction History and Analysis</b>
-</p>
-
-<hr>
-
-<h3>💰 Budget Management</h3>
-
-<p align="center">
-<img src="assets/screenshots/budgets.png" width="95%" alt="FinBot Budget Management"/>
-<br>
-<b>Figure 4 — Budget Tracking Interface</b>
-</p>
-
-<hr>
-
-<h3>🎯 Financial Goals</h3>
-
-<p align="center">
-<img src="assets/screenshots/financial_goals.png" width="95%" alt="FinBot Financial Goals"/>
-<br>
-<b>Figure 5 — Financial Goal Tracking</b>
+  <i>Ask questions about your banking and financial information using natural language.</i>
 </p>
 
 <h2>🛠️ 04. Technology Stack</h2>
@@ -238,10 +197,9 @@ Add your actual application screenshots to assets/screenshots/. The following im
 <tr><td><b>Frontend Framework</b></td><td>Streamlit</td></tr>
 <tr><td><b>Database</b></td><td>MySQL</td></tr>
 <tr><td><b>Database Connectivity</b></td><td>MySQL Connector</td></tr>
-<tr><td><b>Natural Language Processing</b></td><td>NLP</td></tr>
-<tr><td><b>Machine Learning</b></td><td>Scikit-learn</td></tr>
+<tr><td><b>Natural Language Processing</b></td><td>NLP, Text Preprocessing, TF-IDF</td></tr>
+<tr><td><b>Machine Learning</b></td><td>Intent Classification, Scikit-learn</td></tr>
 <tr><td><b>Data Processing</b></td><td>Pandas, NumPy</td></tr>
-<tr><td><b>Data Visualization</b></td><td>Plotly, Matplotlib</td></tr>
 <tr><td><b>Authentication</b></td><td>Bcrypt</td></tr>
 <tr><td><b>Development Tools</b></td><td>Jupyter Notebook, VS Code</td></tr>
 <tr><td><b>Version Control</b></td><td>Git, GitHub</td></tr>
@@ -269,7 +227,7 @@ FinBot follows a structured NLP-based chatbot architecture to understand user qu
 <tr><td align="center"><b>04</b></td><td><b>Entity Extraction</b></td><td>Extract relevant banking and financial entities.</td></tr>
 <tr><td align="center"><b>05</b></td><td><b>SQL Query Builder</b></td><td>Build database queries using detected intents and entities.</td></tr>
 <tr><td align="center"><b>06</b></td><td><b>Database Execution</b></td><td>Retrieve relevant information from MySQL.</td></tr>
-<tr><td align="center"><b>07</b></td><td><b>Response Formatter</b></td><td>Convert database results into readable responses.</td></tr>
+<tr><td align="center"><b>07</b></td><td><b>Response Generation</b></td><td>Convert database results into readable responses.</td></tr>
 <tr><td align="center"><b>08</b></td><td><b>Chatbot Output</b></td><td>Display the final response to the user.</td></tr>
 </tbody>
 </table>
@@ -303,14 +261,14 @@ FinBot follows a structured NLP-based chatbot architecture to understand user qu
                 QUERY EXECUTION
                       |
                       ▼
-              RESPONSE FORMATTER
+              RESPONSE GENERATOR
                       |
                       ▼
                CHATBOT RESPONSE
 
 <h2>🔍 06. NLP & Intent Classification</h2>
 
-FinBot uses NLP techniques to understand user queries, identify the user's requirements, and retrieve relevant financial information.
+FinBot uses NLP techniques to understand user queries, identify user requirements, and retrieve relevant financial information.
 
 <h3>Banking Intents</h3>
 
@@ -323,7 +281,7 @@ FinBot uses NLP techniques to understand user queries, identify the user's requi
 </thead>
 <tbody>
 <tr><td><code>list_accounts</code></td><td>Retrieve all registered bank accounts.</td></tr>
-<tr><td><code>check_balance</code></td><td>Check individual account balance.</td></tr>
+<tr><td><code>check_balance</code></td><td>Check an individual account balance.</td></tr>
 <tr><td><code>total_balance</code></td><td>Calculate total account balances.</td></tr>
 <tr><td><code>recent_transactions</code></td><td>Retrieve recent transactions.</td></tr>
 <tr><td><code>financial_goals</code></td><td>Display financial savings goals.</td></tr>
@@ -339,7 +297,10 @@ FinBot uses NLP techniques to understand user queries, identify the user's requi
 
 <table>
 <thead>
-<tr><th>Intent</th><th>Functionality</th></tr>
+<tr>
+<th>Intent</th>
+<th>Functionality</th>
+</tr>
 </thead>
 <tbody>
 <tr><td><code>greeting</code></td><td>Handle greeting messages.</td></tr>
@@ -358,7 +319,10 @@ FinBot uses a MySQL relational database to store and manage user and financial i
 
 <table>
 <thead>
-<tr><th>Table Name</th><th>Description</th></tr>
+<tr>
+<th>Table Name</th>
+<th>Description</th>
+</tr>
 </thead>
 <tbody>
 <tr><td><code>users</code></td><td>User registration and authentication details.</td></tr>
@@ -371,70 +335,89 @@ FinBot uses a MySQL relational database to store and manage user and financial i
 </tbody>
 </table>
 
-<p><b>🔐 Data Isolation:</b> The application uses the authenticated user ID to retrieve user-specific financial records and maintain data separation between users.</p>
+<p><b>🔐 Data Isolation:</b> The application uses the authenticated user ID to retrieve user-specific financial records.</p>
 
 <h2>📂 08. Project Directory Structure</h2>
 
-Personal_Banking_Chatbot/
-│
-├── authentication/                 
-│   ├── auth.py                      
-│   ├── password.py                   
-│   └── session.py                 
-│
-├── chatbot/                          
-│   └── chatbot_controller.py         
-│
-├── data/                             
-│   ├── clean/                        
-│   └── raw/                         
-│
-├── database/                         
-│   ├── __init__.py
-│   ├── connection.py                 
-│   ├── load_csv_to_mysql.py          
-│   └── schema.sql                    
-│
-├── models/                          
-│   ├── intent_classifier.pkl         
-│   └── tfidf_model.pkl               
-│
-├── nlp/                             
-│   └── 01_Intent_Data_Preprocessing.ipynb
-│   ├── 02_Intent_classification.ipynb          
-│   └── 03_entity_extraction.ipynb   
-│
-├── notebooks/                        
-│   ├── 01_Users_Data_EDA.ipynb
-│   ├── 02_Accounts_Data_EDA.ipynb
-│   ├── 03_transactions_Data_EDA.ipynb
-│   ├── 04_Bills_Data_EDA.ipynb
-│   ├── 05_Budgets_Data_EDA.ipynb
-│   └── 06_Financial_goals_Data_EDA.ipynb
-│
-├── ui_pages/                         
-│   ├── chatbot.py                  
-│   ├── login.py                   
-│   └── signup.py                     
-│
-├── utils/                            
-│   ├── __init__.py
-│   ├── entity_extraction.py          
-│   ├── intent_classification.py    
-│   ├── nlp_preprocessing.py         
-│   ├── response_generator.py        
-│   ├── sql_query_builder.py          
-│   └── test.py                       
-│
-├── app.py                            
-├── .env                              
-└── README.md                        
+The project follows a modular directory structure that separates authentication, chatbot processing, database management, NLP, machine learning models, datasets, and user interface components.
 
-📌 Module Description
+📦 Personal_Banking_Chatbot
+│
+├── 📁 authentication
+│   ├── 🐍 auth.py
+│   ├── 🐍 password.py
+│   └── 🐍 session.py
+│
+├── 📁 chatbot
+│   └── 🐍 chatbot_controller.py
+│
+├── 📁 data
+│   ├── 📁 clean
+│   └── 📁 raw
+│
+├── 📁 database
+│   ├── 🐍 __init__.py
+│   ├── 🐍 connection.py
+│   ├── 🐍 load_csv_to_mysql.py
+│   └── 📄 schema.sql
+│
+├── 📁 models
+│   ├── 🤖 intent_classifier.pkl
+│   └── 🤖 tfidf_model.pkl
+│
+├── 📁 nlp
+│   └── 📓 01_Intent_Data_Preprocessing.ipynb
+│
+├── 📁 notebooks
+│   ├── 📓 01_Users_Data_EDA.ipynb
+│   ├── 📓 02_Accounts_Data_EDA.ipynb
+│   ├── 📓 03_transactions_Data_EDA.ipynb
+│   ├── 📓 04_Bills_Data_EDA.ipynb
+│   ├── 📓 05_Budgets_Data_EDA.ipynb
+│   └── 📓 06_Financial_goals_Data_EDA.ipynb
+│
+├── 📁 ui_pages
+│   ├── 🐍 chatbot.py
+│   ├── 🐍 login.py
+│   └── 🐍 signup.py
+│
+├── 📁 utils
+│   ├── 🐍 __init__.py
+│   ├── 🐍 entity_extraction.py
+│   ├── 🐍 intent_classification.py
+│   ├── 🐍 nlp_preprocessing.py
+│   ├── 🐍 response_generator.py
+│   ├── 🐍 sql_query_builder.py
+│   └── 🐍 test.py
+│
+├── 🐍 app.py
+├── 🔒 .env
+└── 📄 README.md
 
-<table> <thead> <tr> <th>Module</th> <th>Responsibility</th> </tr> </thead> <tbody> <tr> <td><b>authentication/</b></td> <td>Manages user registration, login, password security, and sessions.</td> </tr> <tr> <td><b>chatbot/</b></td> <td>Controls chatbot interactions and coordinates query processing.</td> </tr> <tr> <td><b>data/</b></td> <td>Stores raw and cleaned datasets used by the application.</td> </tr> <tr> <td><b>database/</b></td> <td>Handles MySQL connectivity, database schema, and CSV data loading.</td> </tr> <tr> <td><b>models/</b></td> <td>Stores trained intent classification and TF-IDF models.</td> </tr> <tr> <td><b>nlp/</b></td> <td>Contains NLP-related preprocessing and experimentation notebooks.</td> </tr> <tr> <td><b>notebooks/</b></td> <td>Contains exploratory data analysis notebooks for individual datasets.</td> </tr> <tr> <td><b>ui_pages/</b></td> <td>Contains Streamlit pages for chatbot, login, and signup.</td> </tr> <tr> <td><b>utils/</b></td> <td>Provides NLP preprocessing, entity extraction, intent classification, SQL generation, and response generation utilities.</td> </tr> <tr> <td><b>app.py</b></td> <td>Entry point for launching the Streamlit application.</td> </tr> </tbody> </table>
+📌 Directory & File Description
 
-Security Note: Keep .env, .venv/, and __pycache__/ out of GitHub. Add them to .gitignore. You can include a .env.example file containing placeholder configuration values for other developers.
+<table>
+<thead>
+<tr>
+<th width="30%">Directory / File</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><b><code>authentication/</code></b></td><td>Manages user registration, login, password hashing, and session management.</td></tr>
+<tr><td><b><code>chatbot/</code></b></td><td>Contains the chatbot controller for handling user queries and coordinating processing.</td></tr>
+<tr><td><b><code>data/</code></b></td><td>Stores raw and cleaned financial datasets.</td></tr>
+<tr><td><b><code>database/</code></b></td><td>Handles MySQL connectivity, database schema, and CSV data loading.</td></tr>
+<tr><td><b><code>models/</code></b></td><td>Stores trained intent classification and TF-IDF models.</td></tr>
+<tr><td><b><code>nlp/</code></b></td><td>Contains NLP preprocessing and experimentation notebooks.</td></tr>
+<tr><td><b><code>notebooks/</code></b></td><td>Contains exploratory data analysis notebooks for individual datasets.</td></tr>
+<tr><td><b><code>ui_pages/</code></b></td><td>Contains Streamlit chatbot, login, and signup interfaces.</td></tr>
+<tr><td><b><code>utils/</code></b></td><td>Contains NLP preprocessing, entity extraction, intent classification, SQL query building, and response generation utilities.</td></tr>
+<tr><td><b><code>app.py</code></b></td><td>Main entry point for launching the Streamlit application.</td></tr>
+<tr><td><b><code>.env</code></b></td><td>Stores local environment variables and database credentials. Not committed to GitHub.</td></tr>
+<tr><td><b><code>README.md</code></b></td><td>Project documentation.</td></tr>
+</tbody>
+</table>
 
 <h2 id="-installation">⚙️ 09. Installation & Setup</h2>
 
@@ -450,15 +433,15 @@ cd AI-Powered-Personal-Banking-Financial-Intelligence-Chatbot-FinBot
 
 <h3>Step 3 — Create a Virtual Environment</h3>
 
-python -m venv venv
+python -m venv .venv
 
 Windows:
 
-venv\Scripts\activate
+.venv\Scripts\activate
 
 Linux / macOS:
 
-source venv/bin/activate
+source .venv/bin/activate
 
 <h3>Step 4 — Install Dependencies</h3>
 
@@ -466,11 +449,11 @@ pip install -r requirements.txt
 
 <h3>Step 5 — Configure MySQL Database</h3>
 
-Create a database:
+Create the database in MySQL:
 
 CREATE DATABASE finbot_db;
 
-Configure the database connection and execute the project's schema and data import scripts.
+Execute the project's database schema and load the required datasets using the database setup scripts.
 
 <h3>Step 6 — Configure Environment Variables</h3>
 
@@ -483,7 +466,7 @@ DB_NAME=finbot_db
 DB_PORT=3306
 
 <blockquote>
-<b>⚠️ Security Reminder:</b> Never upload your actual database credentials or <code>.env</code> file to GitHub.
+<b>⚠️ Security Reminder:</b> Never upload your actual database credentials or <code>.env</code> file to GitHub. Use a <code>.env.example</code> file with placeholder values when sharing configuration.
 </blockquote>
 
 <h3>Step 7 — Run the Application</h3>
@@ -540,7 +523,10 @@ saved amounts and remaining amounts.
 
 <table>
 <thead>
-<tr><th>Security Area</th><th>Implementation</th></tr>
+<tr>
+<th width="30%">Security Area</th>
+<th>Implementation</th>
+</tr>
 </thead>
 <tbody>
 <tr><td><b>Password Security</b></td><td>Passwords are hashed using bcrypt.</td></tr>
@@ -560,7 +546,10 @@ saved amounts and remaining amounts.
 
 <table>
 <thead>
-<tr><th>Status</th><th>Planned Enhancement</th></tr>
+<tr>
+<th width="15%">Status</th>
+<th>Planned Enhancement</th>
+</tr>
 </thead>
 <tbody>
 <tr><td>🔲 Planned</td><td>Advanced NLP models for improved intent classification.</td></tr>
