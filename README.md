@@ -169,7 +169,7 @@ User-specific financial data access.
 
 
 
-<h2 id="application-screenshots">🖥️ 03. Application Screenshots</h2>
+<h2 id="-screenshot">🖥️ 03. Application Screenshots</h2>
 
 <p align="center">
   Explore the <b>FinBot — Personal Banking Chatbot</b> interface and its natural language banking functionalities.
