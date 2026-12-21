@@ -375,63 +375,64 @@ FinBot uses a MySQL relational database to store and manage user and financial i
 
 <h2>📂 08. Project Directory Structure</h2>
 
-FinBot/
+Personal_Banking_Chatbot/
 │
-├── authentication/
-│   ├── auth.py
-│   ├── password.py
-│   └── session.py
+├── authentication/                   # User authentication and session management
+│   ├── auth.py                       # User login and registration
+│   ├── password.py                   # Password hashing and verification
+│   └── session.py                    # Session state management
 │
-├── data/
-│   ├── users.csv
-│   ├── accounts.csv
-│   ├── transactions.csv
-│   ├── budgets.csv
-│   ├── bills.csv
-│   ├── financial_goals.csv
-│   └── intent_dataset.csv
+├── chatbot/                          # Chatbot controller
+│   └── chatbot_controller.py         # Handles chatbot query processing
 │
-├── database/
-│   ├── connection.py
-│   ├── queries.py
-│   └── schema.sql
+├── data/                             # Project datasets
+│   ├── clean/                        # Cleaned datasets
+│   └── raw/                          # Original raw datasets
 │
-├── nlp/
-│   ├── preprocessing.py
-│   ├── intent_classifier.py
-│   ├── entity_extraction.py
-│   └── sql_query_builder.py
+├── database/                         # MySQL database operations
+│   ├── __init__.py
+│   ├── connection.py                 # MySQL database connection
+│   ├── load_csv_to_mysql.py          # CSV data loading into MySQL
+│   └── schema.sql                    # Database schema
 │
-├── controllers/
-│   └── chatbot_controller.py
+├── models/                           # Trained machine learning models
+│   ├── intent_classifier.pkl         # Trained intent classification model
+│   └── tfidf_model.pkl               # TF-IDF vectorizer model
 │
-├── ui_pages/
-│   ├── login.py
-│   ├── signup.py
-│   ├── chatbot.py
-│   ├── dashboard.py
-│   ├── transactions.py
-│   ├── financial_goals.py
-│   ├── budgets.py
-│   └── bills.py
+├── nlp/                              # NLP preprocessing notebooks
+│   └── 01_Intent_Data_Preprocessing.ipynb
 │
-├── utils/
-│   ├── response_formatter.py
-│   └── helpers.py
+├── notebooks/                        # Exploratory data analysis notebooks
+│   ├── 01_Users_Data_EDA.ipynb
+│   ├── 02_Accounts_Data_EDA.ipynb
+│   ├── 03_transactions_Data_EDA.ipynb
+│   ├── 04_Bills_Data_EDA.ipynb
+│   ├── 05_Budgets_Data_EDA.ipynb
+│   └── 06_Financial_goals_Data_EDA.ipynb
 │
-├── assets/
-│   └── screenshots/
-│       ├── chatbot.png
-│       ├── dashboard.png
-│       ├── transactions.png
-│       ├── budgets.png
-│       └── financial_goals.png
+├── ui_pages/                         # Streamlit application pages
+│   ├── chatbot.py                    # Chatbot interface
+│   ├── login.py                      # Login page
+│   └── signup.py                     # User registration page
 │
-├── app.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
-└── README.md
+├── utils/                            # NLP and chatbot utility modules
+│   ├── __init__.py
+│   ├── entity_extraction.py          # Extract entities from user queries
+│   ├── intent_classification.py      # Predict user query intent
+│   ├── nlp_preprocessing.py          # Text cleaning and preprocessing
+│   ├── response_generator.py         # Generate chatbot responses
+│   ├── sql_query_builder.py          # Build SQL queries dynamically
+│   └── test.py                       # Testing utilities
+│
+├── app.py                            # Main Streamlit application
+├── .env                              # Environment variables (local only)
+└── README.md                         # Project documentation
+
+📌 Module Description
+
+<table> <thead> <tr> <th>Module</th> <th>Responsibility</th> </tr> </thead> <tbody> <tr> <td><b>authentication/</b></td> <td>Manages user registration, login, password security, and sessions.</td> </tr> <tr> <td><b>chatbot/</b></td> <td>Controls chatbot interactions and coordinates query processing.</td> </tr> <tr> <td><b>data/</b></td> <td>Stores raw and cleaned datasets used by the application.</td> </tr> <tr> <td><b>database/</b></td> <td>Handles MySQL connectivity, database schema, and CSV data loading.</td> </tr> <tr> <td><b>models/</b></td> <td>Stores trained intent classification and TF-IDF models.</td> </tr> <tr> <td><b>nlp/</b></td> <td>Contains NLP-related preprocessing and experimentation notebooks.</td> </tr> <tr> <td><b>notebooks/</b></td> <td>Contains exploratory data analysis notebooks for individual datasets.</td> </tr> <tr> <td><b>ui_pages/</b></td> <td>Contains Streamlit pages for chatbot, login, and signup.</td> </tr> <tr> <td><b>utils/</b></td> <td>Provides NLP preprocessing, entity extraction, intent classification, SQL generation, and response generation utilities.</td> </tr> <tr> <td><b>app.py</b></td> <td>Entry point for launching the Streamlit application.</td> </tr> </tbody> </table>
+
+Security Note: Keep .env, .venv/, and __pycache__/ out of GitHub. Add them to .gitignore. You can include a .env.example file containing placeholder configuration values for other developers.
 
 <h2 id="-installation">⚙️ 09. Installation & Setup</h2>
 
