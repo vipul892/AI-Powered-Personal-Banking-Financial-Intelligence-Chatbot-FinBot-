@@ -6,9 +6,9 @@
 
 **An intelligent conversational banking assistant for smarter personal financial management.**
 
-<p>   \<img src="[https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NLP-Text%20Processing-green](https://img.shields.io/badge/NLP-Text%20Processing-green)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?logo=scikitlearn\&logoColor=white)" /> \</p>
+<p>   <img src="[https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-blue?logo=python\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit\&logoColor=white)" />   <img src="[https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql\&logoColor=white)" />   <img src="[https://img.shields.io/badge/NLP-Text%20Processing-green](https://img.shields.io/badge/NLP-Text%20Processing-green)" />   <img src="[https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?logo=scikitlearn\&logoColor=white)" /> </p>
 
-<p>   \<a href="#overview">Overview\</a> •   \<a href="#features">Features\</a> •   \<a href="#screenshots">Screenshots\</a> •   \<a href="#architecture">Architecture\</a> •   \<a href="#installation">Installation\</a> \</p>
+<p>  <a href="#overview">Overview\</a> •   <a href="#features">Features\</a> •   <a href="#screenshots">Screenshots\</a> •   <a href="#architecture">Architecture\</a> •   <a href="#installation">Installation\</a> </p>
 
 </div>
 
