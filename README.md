@@ -6,9 +6,11 @@ AI-Powered Personal Banking & Financial Intelligence Chatbot
 
 An intelligent conversational banking assistant for smarter personal financial management.
 
-<p>   <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white" />   <img src="https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white" />   <img src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" />   <img src="https://img.shields.io/badge/NLP-Text%20Processing-green" />   <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange?logo=scikitlearn&logoColor=white" /> </p>
+<p> <img src="https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/NLP-Text_Processing-green" /> <img src="https://img.shields.io/badge/Machine_Learning-Scikit--learn-orange?logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Status-Development-orange" /> </p>
 
-<p>   <a href="#overview">Overview</a> •   <a href="#features">Features</a> •   <a href="#screenshots">Screenshots</a> •   <a href="#architecture">Architecture</a> •   <a href="#installation">Installation</a> </p>
+Python | NLP | Machine Learning | Streamlit | MySQL | Financial Analytics
+
+<p> <a href="#overview">Overview</a> • <a href="#features">Features</a> • <a href="#screenshots">Screenshots</a> • <a href="#architecture">Architecture</a> • <a href="#installation">Installation</a> </p>
 
 </div>
 
@@ -18,19 +20,19 @@ An intelligent conversational banking assistant for smarter personal financial m
 
 FinBot is an AI-powered personal banking and financial intelligence chatbot developed using Python, Natural Language Processing (NLP), Streamlit, and MySQL.
 
-The application allows users to interact with their personal financial information using natural language instead of manually navigating banking records or writing SQL queries.
+It enables users to interact with their personal financial information through natural language queries instead of manually navigating banking records or writing SQL queries.
 
-FinBot understands user queries, identifies their intentions, extracts relevant entities, generates appropriate SQL queries, retrieves information from the MySQL database, and provides meaningful conversational responses.
+FinBot processes user queries using an NLP pipeline, identifies user intentions, extracts relevant entities, generates SQL queries, retrieves financial information from MySQL, and provides meaningful conversational responses.
 
-The platform also provides an interactive financial dashboard to monitor account balances, transactions, budgets, bills, and financial goals.
+The application also provides an interactive financial dashboard to monitor accounts, transactions, budgets, bills, and financial goals.
 
 🎯 Project Objectives
 
-Develop an intelligent conversational personal banking assistant.
+Build an intelligent conversational banking assistant.
 
 Implement NLP-based intent classification and entity extraction.
 
-Convert natural language queries into SQL database queries.
+Convert natural language queries into dynamic SQL queries.
 
 Integrate Python with MySQL for financial data management.
 
@@ -46,17 +48,17 @@ Simplify personal financial tracking through conversational interaction.
 
 🤖 Intelligent Banking Chatbot
 
-Natural language-based banking conversations.
+Natural Language Processing: Understand banking-related user queries.
 
-NLP-based intent classification.
+Intent Classification: Identify the purpose of user requests.
 
-Entity extraction from user queries.
+Entity Extraction: Extract banks, account types, dates, categories, and amounts.
 
-Dynamic SQL query generation.
+Dynamic SQL Generation: Generate SQL queries based on detected intents and entities.
 
-Structured financial response generation.
+Conversational Responses: Return structured and readable financial information.
 
-Support for greetings and general conversations.
+General Conversation: Handle greetings, thanks, and general chatbot interactions.
 
 🏦 Account Management
 
@@ -64,43 +66,43 @@ View all registered bank accounts.
 
 Check individual account balances.
 
-Calculate total balances across accounts.
+Calculate total balances across multiple accounts.
 
-Retrieve accounts based on bank and account type.
+Retrieve accounts based on bank name and account type.
 
 💳 Transaction Management
 
-View recent financial transactions.
+Retrieve recent financial transactions.
 
 Analyze income and expenses.
 
-Category-wise transaction analysis.
+Perform category-wise transaction analysis.
 
-Monthly and yearly expense comparisons.
+Compare monthly and yearly expenses.
 
-Retrieve transaction details.
+Retrieve transaction details and history.
 
 📊 Financial Dashboard
 
-Total account balance.
+Monitor total account balances.
 
-Income and expense summaries.
+Analyze income and expense summaries.
 
-Monthly spending analysis.
+Visualize monthly spending trends.
 
-Transaction analytics.
+Analyze category-wise expenses.
 
-Category-wise expense visualizations.
+Display financial KPIs and transaction insights.
 
 💰 Budget Management
 
 View allocated budgets.
 
-Monitor total spending.
+Track total spending.
 
 Calculate remaining budgets.
 
-Track category-wise budget utilization.
+Monitor category-wise budget utilization.
 
 🎯 Financial Goal Tracking
 
@@ -110,7 +112,7 @@ Monitor savings progress.
 
 Track target and saved amounts.
 
-Calculate remaining amounts.
+Calculate remaining amounts required to achieve goals.
 
 🧾 Bill Management
 
@@ -118,9 +120,9 @@ View upcoming bills.
 
 Check pending bills.
 
-Track payment status.
+Monitor payment status.
 
-Monitor bill due dates.
+Track bill due dates.
 
 🔐 User Authentication
 
@@ -136,41 +138,25 @@ User-specific financial data access.
 
 🖥️ 3. Application Screenshots
 
-The following section showcases the FinBot application interface.
-
 🤖 Chatbot Interface
 
-<div align="center">
-  <img src="assets/screenshots/chatbot.png" width="90%" alt="FinBot Chatbot Interface" />
-  <p><b>Figure 1:</b> Interactive Personal Banking Chatbot</p>
-</div>
+<div align="center"> <img src="assets/screenshots/chatbot.png" width="95%" alt="FinBot Chatbot Interface"/> <p><b>Figure 1: Interactive Personal Banking Chatbot</b></p> </div>
 
 📊 Financial Dashboard
 
-<div align="center">
-  <img src="assets/screenshots/dashboard.png" width="90%" alt="FinBot Financial Dashboard" />
-  <p><b>Figure 2:</b> Financial Dashboard and Analytics</p>
-</div>
+<div align="center"> <img src="assets/screenshots/dashboard.png" width="95%" alt="FinBot Financial Dashboard"/> <p><b>Figure 2: Financial Dashboard and Analytics</b></p> </div>
 
 💳 Transaction Management
 
-<div align="center">   <img src="assets/screenshots/transactions.png" width="90%" alt="FinBot Transaction Management" />   <p><b>Figure 3:</b> Transaction History and Analysis</p> </div>
+<div align="center"> <img src="assets/screenshots/transactions.png" width="95%" alt="FinBot Transaction Management"/> <p><b>Figure 3: Transaction History and Analysis</b></p> </div>
 
 💰 Budget Management
 
-<div align="center">
-  <img src="assets/screenshots/budgets.png" width="90%" alt="FinBot Budget Management" />
-  <p><b>Figure 4:</b> Budget Tracking Interface</p>
-</div>
+<div align="center"> <img src="assets/screenshots/budgets.png" width="95%" alt="FinBot Budget Management"/> <p><b>Figure 4: Budget Tracking Interface</b></p> </div>
 
 🎯 Financial Goals
 
-<div align="center">
-  <img src="assets/screenshots/financial_goals.png" width="90%" alt="FinBot Financial Goals" />
-  <p><b>Figure 5:</b> Financial Goal Tracking</p>
-</div>
-
-Note: Add your actual application screenshots using the filenames shown above. These image paths are placeholders until you upload the screenshots to GitHub.
+<div align="center"> <img src="assets/screenshots/financial_goals.png" width="95%" alt="FinBot Financial Goals"/> <p><b>Figure 5: Financial Goal Tracking</b></p> </div>
 
 🛠️ 4. Technology Stack
 
@@ -214,71 +200,109 @@ Authentication
 
 Bcrypt
 
-Environment
+Development Environment
 
 Jupyter Notebook, VS Code
 
 Version Control
 
-Git and GitHub
+Git, GitHub
 
 <a id="architecture"></a>
 
 🧠 5. System Architecture
 
-FinBot follows a structured NLP-based chatbot architecture to process user queries and retrieve financial information.
+FinBot follows a structured NLP-based chatbot architecture to understand user queries and retrieve financial information.
 
 NLP Processing Workflow
 
-User Input: Accept natural language queries through the Streamlit interface.
+Step
 
-Text Preprocessing: Clean, normalize, and prepare user input.
+Component
 
-Intent Classification: Identify the purpose of the query.
+Description
 
-Entity Extraction: Extract relevant information such as bank name, account type, dates, categories, and amounts.
+1
 
-SQL Query Generation: Generate SQL queries according to the identified intent and entities.
+User Input
 
-Database Execution: Retrieve relevant information from MySQL.
+Accept natural language queries through Streamlit.
 
-Response Formatting: Convert database results into understandable responses.
+2
 
-Chatbot Output: Display the final response to the authenticated user.
+Text Preprocessing
+
+Clean and normalize user input.
+
+3
+
+Intent Classification
+
+Identify the purpose of the query.
+
+4
+
+Entity Extraction
+
+Extract relevant banking and financial entities.
+
+5
+
+SQL Query Builder
+
+Generate database queries based on intent and entities.
+
+6
+
+Database Execution
+
+Retrieve relevant information from MySQL.
+
+7
+
+Response Formatter
+
+Format database results into readable responses.
+
+8
+
+Chatbot Output
+
+Display the final response to the user.
 
 Architecture Diagram
 
-              USER
-                |
-                ▼
-       STREAMLIT INTERFACE
-                |
-                ▼
-         USER QUERY INPUT
-                |
-                ▼
-       TEXT PREPROCESSING
-                |
-                ▼
-       INTENT CLASSIFICATION
-                |
-                ▼
-        ENTITY EXTRACTION
-                |
-                ▼
-        SQL QUERY BUILDER
-                |
-                ▼
-         MYSQL DATABASE
-                |
-                ▼
-         QUERY EXECUTION
-                |
-                ▼
-        RESPONSE FORMATTER
-                |
-                ▼
-        CHATBOT RESPONSE
+                  USER
+                    |
+                    ▼
+           STREAMLIT INTERFACE
+                    |
+                    ▼
+             USER QUERY INPUT
+                    |
+                    ▼
+            TEXT PREPROCESSING
+                    |
+                    ▼
+           INTENT CLASSIFICATION
+                    |
+                    ▼
+             ENTITY EXTRACTION
+                    |
+                    ▼
+             SQL QUERY BUILDER
+                    |
+                    ▼
+              MYSQL DATABASE
+                    |
+                    ▼
+              QUERY EXECUTION
+                    |
+                    ▼
+             RESPONSE FORMATTER
+                    |
+                    ▼
+              CHATBOT RESPONSE
 
 🔍 6. NLP & Intent Classification
 
@@ -292,43 +316,43 @@ Functionality
 
 list_accounts
 
-Retrieve all bank accounts
+Retrieve all bank accounts.
 
 check_balance
 
-Check individual account balance
+Check individual account balance.
 
 total_balance
 
-Calculate total account balance
+Calculate total account balance.
 
 recent_transactions
 
-Retrieve recent transactions
+Retrieve recent transactions.
 
 financial_goals
 
-Display financial goals
+Display financial goals.
 
 budget_remaining
 
-Calculate remaining budget
+Calculate remaining budget.
 
 check_budget
 
-Retrieve budget information
+Retrieve budget information.
 
 check_bills
 
-Display bill information
+Display bill information.
 
 monthly_comparison
 
-Compare monthly expenses
+Compare monthly expenses.
 
 yearly_category_expense
 
-Analyze yearly category expenses
+Analyze yearly category expenses.
 
 Conversational Intents
 
@@ -338,31 +362,31 @@ Functionality
 
 greeting
 
-Handle greeting messages
+Handle greeting messages.
 
 goodbye
 
-Handle conversation endings
+Handle conversation endings.
 
 thanks
 
-Respond to appreciation
+Respond to appreciation.
 
 bot_identity
 
-Explain chatbot identity
+Explain chatbot identity.
 
 bot_capabilities
 
-Explain chatbot capabilities
+Explain chatbot capabilities.
 
 bot_status
 
-Respond to status-related queries
+Respond to status-related queries.
 
 general_conversation
 
-Handle general conversations
+Handle general conversations.
 
 🗄️ 7. Database Design
 
@@ -374,33 +398,33 @@ Description
 
 users
 
-User registration and authentication details
+User registration and authentication details.
 
 accounts
 
-Bank account information and balances
+Bank account information and balances.
 
 transactions
 
-Income and expense records
+Income and expense records.
 
 budgets
 
-User-defined financial budgets
+User-defined financial budgets.
 
 bills
 
-Bill information and payment status
+Bill information and payment status.
 
 financial_goals
 
-Financial savings goals
+Financial savings goals.
 
 intent_dataset
 
-Intent classification training data
+Intent classification training data.
 
-The application retrieves user-specific information using the authenticated user ID to maintain data separation between users.
+Data Security: The application uses the authenticated user ID to retrieve user-specific financial records and maintain data separation between users.
 
 📂 8. Project Directory Structure
 
@@ -462,13 +486,11 @@ AI-Powered-Personal-Banking-Financial-Intelligence-Chatbot-FinBot/
 ├── .gitignore
 └── README.md
 
-Adjust the directory structure to match your actual project.
-
 <a id="installation"></a>
 
 ⚙️ 9. Installation and Setup
 
-Step 1: Clone Repository
+Step 1: Clone the Repository
 
 git clone https://github.com/vipul892/AI-Powered-Personal-Banking-Financial-Intelligence-Chatbot-FinBot.git
 
@@ -480,23 +502,21 @@ Step 3: Create Virtual Environment
 
 python -m venv venv
 
-Activate the environment:
-
-Windows:
+Activate Environment – Windows
 
 venv\Scripts\activate
 
-Linux / macOS:
+Activate Environment – Linux / macOS
 
 source venv/bin/activate
 
-Step 4: Install Required Libraries
+Step 4: Install Dependencies
 
 pip install -r requirements.txt
 
 Step 5: Configure MySQL Database
 
-Create the database:
+Create a MySQL database:
 
 CREATE DATABASE finbot_db;
 
@@ -522,7 +542,7 @@ Open the local URL provided in the terminal to access FinBot.
 
 💬 10. Example Chatbot Conversations
 
-Example 1: Account Balance
+Example 1: Check Account Balance
 
 User:
 What is my account balance?
@@ -566,17 +586,17 @@ saved amounts and remaining amounts.
 
 🔒 11. Security Considerations
 
-Password hashing using bcrypt.
+Password Security: Passwords are hashed using bcrypt.
 
-Session-based user authentication.
+Authentication: Session-based user authentication.
 
-User-specific financial data retrieval.
+Data Isolation: User-specific financial data retrieval.
 
-Database access restricted using authenticated user IDs.
+Database Security: Queries use the authenticated user ID.
 
-Environment-based database configuration.
+Configuration Security: Database credentials are stored in environment variables.
 
-Sensitive credentials excluded from version control.
+GitHub Security: Sensitive credentials are excluded from version control.
 
 Disclaimer: FinBot is an educational and portfolio project using sample/synthetic financial data. It is not connected to actual banking infrastructure and does not perform real financial transactions.
 
@@ -608,8 +628,7 @@ Vipul Alsundkar
 
 Python Developer | Machine Learning | NLP | Data Analytics
 
-<a href="https://github.com/vipul892">GitHub</a> •
-<a href="https://www.linkedin.com/in/vipul-alsundkar-6891593a0/">LinkedIn</a>
+<p> <a href="https://github.com/vipul892">GitHub</a> • <a href="https://www.linkedin.com/in/vipul-alsundkar-6891593a0/">LinkedIn</a> </p>
 
 </div>
 
