@@ -1,0 +1,200 @@
+account_id,user_id,account_name,account_type,current_balance
+115,59,PNB Current Account,Current,"₹75,751.67"
+92,48,Axis Bank Salary Account,Salary,171947.65
+16,8,Canara Bank Savings Account,Savings,201029.09
+58,28,Kotak Mahindra Current Account,Current,295232.2
+108,55,PNB Salary Account,Salary,300454.28
+6,3,IndusInd Bank Salary Account,Salary,259383.61
+193,100,ICICI Bank Salary Account,Salary,416780.11
+184,95,PNB Current Account,Current Account,88222.3
+89,46,Canara Bank Current Account,Current,412877.24
+192,99,Kotak Mahindra Savings Account,Savings,30967.14
+156,79,Axis Bank Salary Account,Salary,391540.62
+105,54,Canara Bank Savings Account,Savings,402903.41
+91,47,Canara Bank Salary Account,Salary,
+81,41,ICICI Bank Savings Account,Savings,404103.06
+168,85,Bank of Baroda Savings Account,Savings,72608.57
+147,76,Kotak Mahindra Savings Account,Savings,420396.26
+130,67,SBI Savings Account,Savings,363423.04
+118,60,Canara Bank Current Account,Current,394556.42
+45,22,Bank of Baroda Savings Account,Savings,324865.46
+151,77,SBI Current Account,Current,56241.65
+25,12,Kotak Mahindra Salary Account,Salary,301626.58
+57,28,HDFC Bank Salary Account,Salary,266171.3
+43,21,IndusInd Bank Salary Account,Salary,436375.96
+127,66,Bank of Baroda Savings Account,Savings,231797.83
+133,68,Union Bank Salary Account,Salary,65927.53
+119,61,HDFC Bank Savings Account,Savings,"₹145,163.06"
+121,63,IndusInd Bank Salary Account,Salary,229327.6
+194,100,ICICI Bank Savings Account,Savings,51808.01
+99,51,PNB Savings Account,Savings,80756.66
+13,6,Axis Bank Savings Account,Savings,252682.1
+66,33,Union Bank Current Account,Current,264829.02
+72,37,ICICI Bank Salary Account,Salary,"₹223,102.98"
+188,96,Kotak Mahindra Current Account,Current,191987.99
+7,4,ICICI Bank Salary Account,Salary,"₹69,790.27"
+47,23,PNB Savings Account,Savings,50604.81
+186,96,Kotak Mahindra Savings Account,Savings,118229.31
+126,65,,Current,61849.97
+32,15,Union Bank Savings Account,Savings,229461.79
+172,88,PNB Salary Account,Salary,81165.02
+31,15,SBI Salary Account,Salary,79282.13
+161,82,Axis Bank Salary Account,Salary,391430.86
+83,42,Union Bank Current Account,Current,252883.98
+116,60,SBI Salary Account,Salary Account,87236.59
+165,84,IndusInd Bank Savings Account,,368923.39
+12,6,Union Bank Savings Account,Savings,288545.5
+77,40,IndusInd Bank Salary Account,Salary,154553.5
+54,26,Kotak Mahindra Current Account,Current,343265.63
+190,97,SBI Savings Account,Savings,239498.8
+118,60,Axis Bank Current Account,Current,394556.42
+19,9,PNB Salary Account,Salary,111401.25
+163,83,Canara Bank Salary Account,Salary Account,112604.76
+169,86,ICICI Bank Current Account,Current,372501.57
+85,43,HDFC Bank Savings Account,Savings,132305.33
+182,94,Axis Bank Current Account,Current,"₹394,752.18"
+191,98,SBI Savings Account,Savings,52938.98
+189,97,Canara Bank Current Account,Current,"₹173,137.45"
+53,26,Axis Bank Current Account,Current,386623.51
+124,64,SBI Savings Account,Savings,109507.97
+46,22,Bank of Baroda Salary Account,Salary,206617.78
+114,58,Bank of Baroda Salary Account,Salary,62259.01
+42,20,IndusInd Bank Savings Account,Savings,317270.55
+24,12,Axis Bank Savings Account,Savings,354483.01
+160,82,Bank of Baroda Current Account,Current,
+171,87,SBI Savings Account,Savings,415068.95
+101,52,IndusInd Bank Savings Account,Savings,200312.9
+148,76,SBI Current Account,Current,363527.52
+177,91,IndusInd Bank Savings Account,savings,31594.81
+25,12,Axis Bank Salary Account,Salary,301626.58
+95,50,Canara Bank Salary Account,Salary,429181.53
+51,25,PNB Salary Account,Salary,264015.05
+128,66,Union Bank Salary Account,Salary,314864
+40,19,Canara Bank Savings Account,Savings,433158.77
+60,29,Kotak Mahindra Current Account,Current,26393.46
+120,62,SBI Savings Account,Savings,351612.94
+107,55,Kotak Mahindra Current Account,Current,349229.49
+137,71,Canara Bank Savings Account,Savings,"₹300,985.98"
+103,53,IndusInd Bank Savings Account,,338884.74
+10,5,Union Bank Salary Account,Salary,257834.36
+75,39,Union Bank Salary Account,Salary,217282.32
+134,69,HDFC Bank Salary Account,Salary,417982.65
+63,32,Union Bank Salary Account,Salary,53704.11
+174,89,PNB Current Account, CURRENT ,59046.61
+166,85,Union Bank Savings Account,Savings,37419.01
+121,63,Canara Bank Salary Account,Salary,229327.6
+146,75,HDFC Bank Salary Account,Salary,"₹271,450.81"
+82,42,Canara Bank Savings Account,Savings,"₹69,990.10"
+11,5,Canara Bank Current Account,Current,346129.49
+64,32,ICICI Bank Salary Account,Salary,267738.9
+176,90,HDFC Bank Salary Account,Salary,32484.77
+100,51,Canara Bank Current Account,Current,27850.49
+142,73,ICICI Bank Salary Account,Salary,288217
+111,57,ICICI Bank Current Account,Current,124007.55
+129,67,HDFC Bank Current Account,Current,96300.84
+17,9,Kotak Mahindra Salary Account,Salary,188569.66
+73,38,IndusInd Bank Savings Account,Savings,224892.49
+139,72,PNB Savings Account,Savings,134609.23
+55,27,IndusInd Bank Savings Account,savings,198985.12
+1,1,Union Bank Current Account,Current,11254.12
+150,77,PNB Savings Account,Savings,15883.86
+93,49,Union Bank Savings Account,Savings,365247.15
+155,79,Canara Bank Savings Account,Saving,275858.99
+5,3,SBI Current Account,Current,210840.77
+167,85,HDFC Bank Savings Account,Savings,270739.68
+125,64,PNB Savings Account,Savings,66265.42
+98,51,PNB Savings Account,Savings,421731.26
+123,64,Canara Bank Current Account,Current,14159.84
+9,4,Kotak Mahindra Salary Account,Salary,303434.11
+84,43,ICICI Bank Current Account,Current,305130.12
+159,81,Canara Bank Savings Account,Savings,196239.88
+86,44,Bank of Baroda Current Account,Current,"₹299,464.80"
+87,45,Axis Bank Salary Account,Salary,347742.19
+14,7,ICICI Bank Current Account,Current,142345.94
+35,17,HDFC Bank Salary Account,Salary,"₹176,411.38"
+173,88,ICICI Bank Current Account,Current,133846.28
+94,49,Kotak Mahindra Salary Account,Salary,148175.39
+152,78,ICICI Bank Current Account,Current,374607.45
+34,16,HDFC Bank Savings Account,Savings,315773.61
+22,11,Kotak Mahindra Current Account,Current,300567.1
+132,68,IndusInd Bank Current Account,Current,334630.93
+179,93,PNB Savings Account, SAVINGS ,181984.66
+88,45,PNB Salary Account,Salary,
+122,63,Union Bank Current Account,Current,71602.7
+109,56,IndusInd Bank Savings Account,Savings,173156.72
+104,54,IndusInd Bank Salary Account,Salary,"₹401,730.28"
+145,74,ICICI Bank Salary Account,Salary,193248.53
+38,18,PNB Savings Account,Savings,167921.17
+170,87,HDFC Bank Savings Account,Savings,71591.39
+70,35,Axis Bank Current Account,Current,"₹221,178.12"
+90,46,Canara Bank Salary Account, SALARY ,109754.58
+3,1,Axis Bank Current Account,Current,
+20,10,Kotak Mahindra Savings Account,Savings,33769.81
+68,34,PNB Savings Account,Savings,269184.65
+175,89,PNB Salary Account,Salary,17347.42
+52,25,Axis Bank Salary Account,Salary,86133.57
+79,41,PNB Savings Account,Saving,17552.54
+44,21,ICICI Bank Savings Account,,352207.9
+65,33,Bank of Baroda Current Account,Current,416903.09
+67,33,Kotak Mahindra Current Account,Current Account,161316.45
+143,74,SBI Savings Account,Savings,54806.65
+62,31,IndusInd Bank Savings Account,Savings,71879.69
+21,11,Union Bank Salary Account,Salary,137768.44
+144,74,Kotak Mahindra Current Account,Current,70030.1
+154,78,Bank of Baroda Current Account,Current,110827.21
+187,96,Axis Bank Current Account,Current,260484.83
+15,8,IndusInd Bank Savings Account,Savings,21621.48
+141,73,PNB Savings Account,Savings,253397.53
+140,73,Union Bank Salary Account,Salary,18987.9
+76,40,PNB Savings Account,Savings,126003.24
+80,41,HDFC Bank Current Account,Current,373221.03
+23,11,HDFC Bank Savings Account,Savings,254208.21
+59,29,Union Bank Savings Account,Savings,191786.87
+102,52,Union Bank Savings Account,Savings,446630
+110,56,Axis Bank Salary Account,Salary,49754.27
+33,16,Union Bank Savings Account,Savings,75321.95
+178,92,ICICI Bank Current Account,Current,269285.57
+74,39,PNB Savings Account,Savings,260703.8
+164,84,Bank of Baroda Salary Account,Salary,337738.31
+56,27,Canara Bank Salary Account,Salary,285270.51
+36,17,Union Bank Savings Account,Savings,141268.34
+50,24,Kotak Mahindra Salary Account,Salary,97444.61
+153,78,HDFC Bank Savings Account,Savings,360193.15
+138,72,ICICI Bank Savings Account,Savings,430385.48
+37,18,IndusInd Bank Salary Account,Salary,286584.91
+4,2,Canara Bank Current Account,Current,319683.1
+41,19,Bank of Baroda Salary Account,Salary,409592.67
+71,36,Canara Bank Salary Account,Salary,353968.97
+96,50,Union Bank Current Account,Current,136585.68
+106,54,Axis Bank Current Account,current,"₹237,335.40"
+181,94,HDFC Bank Savings Account,Savings,231000.6
+158,80,HDFC Bank Salary Account,Salary,190356.63
+48,23,IndusInd Bank Current Account,Current,406950.26
+192,99,Axis Bank Savings Account,Savings,30967.14
+18,9,PNB Savings Account,,385204.16
+61,30,SBI Current Account,Current,226343.94
+113,58,ICICI Bank Salary Account,Salary,114508.99
+69,35,HDFC Bank Savings Account,Savings,431683.17
+26,13,Kotak Mahindra Current Account,Current,367797.01
+39,19,HDFC Bank Current Account, CURRENT ,60158.61
+49,24,Canara Bank Salary Account,Salary,209453.12
+162,83,HDFC Bank Current Account,Current,117545.09
+149,76,HDFC Bank Savings Account,Savings,214582.67
+112,57,SBI Savings Account,Savings,422071.41
+136,70,SBI Salary Account,Salary,141019.32
+97,50,Bank of Baroda Salary Account,Salary,235655.25
+8,4,PNB Salary Account,Salary,58622.29
+28,14,Kotak Mahindra Salary Account,Salary,18038.74
+183,95,HDFC Bank Savings Account,Savings,27215.98
+131,67,HDFC Bank Salary Account,Salary,324209.95
+29,14,ICICI Bank Savings Account,Savings,"₹47,801.15"
+180,93,SBI Salary Account,Salary,148552.06
+157,80,Kotak Mahindra Savings Account,Savings,274573.36
+117,60,IndusInd Bank Current Account,Current,272927.19
+30,15,Bank of Baroda Savings Account,Savings,212149.74
+195,100,PNB Current Account,Current,380860.13
+78,40,Axis Bank Current Account,Current,238137.2
+185,95,PNB Savings Account,Savings,112641.23
+27,13,Canara Bank Salary Account,Salary,81802.03
+135,69,HDFC Bank Current Account,Current,183729.56
+2,1,Bank of Baroda Current Account,Current,355820.57
