@@ -302,7 +302,11 @@ User-specific financial data access.
 <p>Explore monthly expense comparisons and yearly category-wise spending through chatbot queries.</p>
 
 <p align="center">
-  <img src="assets/screenshots/expense_analysis.png" width="90%" alt="Financial Expense Analysis"/>
+  <img src="assets/screenshots/expense_analysis1.png" width="90%" alt="Financial Expense Analysis"/>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/expense_analysis2.png" width="90%" alt="Financial Expense Analysis"/>
 </p>
 
 <p align="center">
